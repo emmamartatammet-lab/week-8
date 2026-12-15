@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -41,8 +42,18 @@
                 <p class="subtitle">Business Management student</p>
             </div>
 
-            <img class="portrait" src="images/me.jpg"
-                 alt="Portrait of Emma Marta Tammet">
+            <!-- Image carousel -->
+            <button type="button" class="photo-carousel"
+                    aria-label="Show next profile photo">
+
+                <img class="portrait" src="images/me.jpg"
+                     alt="Portrait of Emma Marta Tammet">
+
+                <span class="photo-hint">
+                    Click to change photo
+                </span>
+
+            </button>
 
             <div class="contact" id="contact">
                 <h2>Contact details</h2>
@@ -154,6 +165,9 @@
             </a>
         </p>
     </footer>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
 
 </body>
 </html>
